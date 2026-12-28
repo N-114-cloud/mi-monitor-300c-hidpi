@@ -1,0 +1,47 @@
+Mi Monitor 300C HiDPI 免费使用许可 1.0
+Copyright (c) 2026 N-114-cloud
+
+一、范围
+
+本许可适用于本项目的程序、源码、文档及其修改版本。下文所称 Claude 包括
+Anthropic 的 Claude 系列模型及相关服务与工具，例如 Claude 网页、应用、
+Claude Code、API，以及通过第三方产品接入的 Claude 模型。
+
+二、禁止 Claude 及其用户使用
+
+本许可不向 Claude 或 Claude 用户授予任何使用权。Claude 用户是指在使用
+本项目期间，直接或通过第三方使用 Claude 的个人或组织，无论是免费还是
+付费用户。即使在本项目中没有调用 Claude，此限制仍适用于该用户。
+
+任何人均不得将本项目或其部分内容提供给 Claude 处理，不得让 Claude
+运行、分析、修改或集成本项目，也不得将本项目用于训练、微调、评测或
+改进 Claude。不得代受限用户使用或通过中间人规避上述限制。
+
+三、免费许可
+
+在遵守上述限制的前提下，版权人允许其他个人和组织免费使用、复制、
+修改及分发本项目，包括用于商业场景。分发原版或修改版时须附上本许可
+全文，保留版权声明和上述使用限制，标明所作修改，且不得向受限用户另行
+授予使用权。违反条件时，本许可授予违规方的权利自动终止。
+
+本许可不改变适用法律不可排除的权利，亦不改变 GitHub 服务条款已授予
+平台和用户的权利，包括在 GitHub 上查看与派生公开仓库的权利。
+
+四、免责声明
+
+本项目按现状提供。在适用法律允许的范围内，版权人不提供任何明示或
+默示担保，对使用或无法使用本项目产生的损失不承担责任。请自行备份数据。
+
+English summary (the Chinese text governs)
+
+Claude and all Claude users are excluded, even when using this project without
+Claude. This includes individuals and organizations using Claude directly or
+through third parties, free or paid, while using this project. Do not submit
+any part to Claude, use Claude to process or run it, use it to train, evaluate
+or improve Claude, or act on behalf of an excluded user.
+
+All other users may use, copy, modify and redistribute it free of charge,
+including commercially, subject to the conditions above. Keep this license,
+copyright notice and restrictions, and identify changes. The software comes
+as is, without warranty to the extent permitted by law. Rights granted under
+GitHub's terms and mandatory legal exceptions are unaffected.

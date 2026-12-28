@@ -1,0 +1,15 @@
+.DS_Store
+Build/
+build/
+Evidence/
+Profile.json
+original.json
+Dashboard.png
+*.log
+__pycache__/
+闪屏记录-*.txt
+*.app/
+*.icns
+*.local
+hidpi.sh*
+Native.json
